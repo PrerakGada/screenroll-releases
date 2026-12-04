@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Screenroll</title>
+    <link>https://screenroll.prerakgada.in/</link>
+    <description>Screenroll updates</description>
+    <language>en</language>
+    <item>
+      <title>Screenroll 0.1.5 (alpha)</title>
+      <pubDate>Fri, 04 Dec 2026 10:19:44 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/PrerakGada/screenroll-releases/releases/tag/v0.1.5</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<p>Screenroll 0.1.5 adds <strong>automatic beta updates</strong> powered by Sparkle 2.10.</p>
+<h3>What changed</h3>
+<ul><li><strong>Automatic beta updates (Sparkle 2.10):</strong> Screenroll checks for new releases quietly about 10 seconds after launch and every hour in the background, verifies each update with an EdDSA signature before extracting it, and downloads updates automatically so they are ready to install or apply when you quit.</li><li><strong>Clear update indicators across the app:</strong> when an update is available or ready to install, you see a dot badge on the menu-bar icon, a top row in the menu-bar menu, a banner in the History window, and an Updates pill in Settings.</li><li><strong>Settings controls:</strong> manage automatic checks, background downloads, and manual "Check for Updates…" checks in <strong>Settings › General › Updates</strong> and <strong>Settings › About</strong>.</li><li><strong>Existing users:</strong> update manually to 0.1.5 once (via the DMG or Homebrew); Screenroll will update itself automatically from this release onward.</li></ul>
+<h3>Install or update</h3>
+<p>Download <code>Screenroll-0.1.5.dmg</code> and drag Screenroll to Applications, or install/upgrade with Homebrew:</p>
+<ul><li>Fresh install: <code>brew install --cask prerakgada/tap/screenroll</code></li><li>Existing installation: <code>brew upgrade --cask screenroll</code></li></ul>
+<p>Apple Silicon and macOS 26 or newer. Signed with Developer ID and notarized by Apple.</p>
+<h3>Alpha status</h3>
+<p>Screenroll remains an alpha. The existing capture, recording and annotation limitations listed in the 0.1.2 release notes still apply. Captures stay on your Mac; the app connects to the internet only to check for updates (using the public appcast, with system profiling disabled) and when you send feedback.</p>
+<p>© 2026 Engaze</p>]]></description>
+      <enclosure url="https://github.com/PrerakGada/screenroll-releases/releases/download/v0.1.5/Screenroll-0.1.5.zip" length="9323249" type="application/octet-stream" sparkle:edSignature="c4DIbO2dpOOOobcuCCtP8AH56E7ZQj+p3pxmlZUYmdNCTB7sqKjyf+klFIuIkdkwDFm6r+1LUEEB2lzhePV2CA=="/>
+    </item>
+  </channel>
+</rss>
