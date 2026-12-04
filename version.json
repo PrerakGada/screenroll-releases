@@ -1,16 +1,16 @@
 {
-  "version": "0.1.4",
-  "build": "5",
+  "version": "0.1.5",
+  "build": "6",
   "channel": "alpha",
   "bundleIdentifier": "com.engaze.screenroll",
   "minimumSystemVersion": "26.0",
-  "releaseTag": "v0.1.4",
-  "releaseTitle": "Screenroll 0.1.4 (alpha)",
+  "releaseTag": "v0.1.5",
+  "releaseTitle": "Screenroll 0.1.5 (alpha)",
   "releasesRepository": "PrerakGada/screenroll-releases",
-  "homebrewVersion": "0.1.4",
+  "homebrewVersion": "0.1.5",
   "cask": "screenroll",
   "assets": {
-    "dmg": "Screenroll-0.1.4.dmg",
-    "zip": "Screenroll-0.1.4.zip"
+    "dmg": "Screenroll-0.1.5.dmg",
+    "zip": "Screenroll-0.1.5.zip"
   }
 }

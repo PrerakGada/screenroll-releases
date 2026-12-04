@@ -8,13 +8,14 @@ This repository only holds the signed downloads. Website: <https://screenroll.pr
 
 ## This is an alpha
 
-Screenroll 0.1.4 is the fifth alpha. It is signed and notarized by Apple and passes its own automated checks,
+Screenroll 0.1.5 is the sixth alpha. It is signed and notarized by Apple and passes its own automated checks,
 but capturing and recording the real screen have had very little use so far. Expect rough edges, and keep a
-second copy of anything you cannot lose. There is no in-app updater yet: update with `brew upgrade --cask screenroll`
-or the newest disk image.
+second copy of anything you cannot lose. Starting with 0.1.5, Screenroll checks for and downloads updates
+automatically via Sparkle 2.10 (or update with `brew upgrade --cask screenroll` or the newest disk image).
 
-New in 0.1.4: **⇧⌘4 freezes the screen the moment you press it**, so hover states, open menus and tooltips stay in the
-screenshot. 0.1.3 brought the ⇧⌘5 chooser (capture or record the whole screen, a window or an area) and the Bracket Pal look.
+New in 0.1.5: **automatic beta updates** powered by Sparkle 2.10, with hourly and post-launch checks, EdDSA-verified
+background downloads, menu-bar and History indicators, and update controls in Settings. 0.1.4 made ⇧⌘4 freeze the
+screen so hover states, open menus and tooltips stay in the screenshot.
 
 ## Requirements
 
@@ -32,7 +33,7 @@ open -a Screenroll
 
 Homebrew also links the `screenroll` command-line tool.
 
-Or [download the DMG](https://github.com/PrerakGada/screenroll-releases/releases/download/v0.1.4/Screenroll-0.1.4.dmg):
+Or [download the DMG](https://github.com/PrerakGada/screenroll-releases/releases/download/v0.1.5/Screenroll-0.1.5.dmg):
 
 1. Open the downloaded disk image.
 2. Drag **Screenroll** onto the **Applications** shortcut.
@@ -59,10 +60,10 @@ once. Turn it off in the welcome window or Settings › General, and it stays of
 
 Your captures stay on your Mac: history in `~/Library/Application Support/Screenroll`, saved files where you choose
 (`~/Pictures/Screenroll` by default), and they are never uploaded. Screenroll has no account, no analytics and no
-telemetry, and does not check for updates. Its only network request is the feedback you send from Report a Problem… or
-Send Feedback…, and only when you press Send: your message, the name and email if you added them, and the Screenroll
-version, macOS version and Mac model. The server notes a rough location (country, region and city) from your
-connection and stores no IP address.
+telemetry. It connects to the internet only to check the public appcast for updates (with system profiling disabled)
+and when you send feedback from Report a Problem… or Send Feedback…, and only when you press Send: your message,
+the name and email if you added them, and the Screenroll version, macOS version and Mac model. The server notes a
+rough location (country, region and city) from your connection and stores no IP address.
 
 ## Uninstall
 
